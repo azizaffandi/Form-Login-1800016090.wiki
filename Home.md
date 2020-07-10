@@ -26,7 +26,7 @@ selanjutnya masuk ke browser untuk melihatnya
 
 ![7](https://user-images.githubusercontent.com/62317116/87103970-bebed000-c280-11ea-925c-0e1ff477377c.JPG)
 
-5. Membuat file baru didalam controllers dan menuliskan kodingan seperti gambar dibawah serta membuat file baru didalam folder views
+5. Selanjutnya, membuat file baru didalam controllers dan menuliskan kodingan seperti gambar dibawah serta membuat file baru didalam folder views
 
 ![8](https://user-images.githubusercontent.com/62317116/87104352-d64a8880-c281-11ea-977c-ac09a9829bec.JPG)
 
@@ -36,7 +36,7 @@ selanjutnya masuk ke browser untuk melihatnya
 
 ![10](https://user-images.githubusercontent.com/62317116/87104691-e0b95200-c282-11ea-84f9-edd7d8abfc76.JPG)
 
-7. Selanjutnya,, yaitu membuat function didalam login dengan menambahkan kode seperti dibawah ini.
+7. Selanjutnya, yaitu membuat function didalam login dengan menambahkan kode seperti dibawah ini.
 
 ![11](https://user-images.githubusercontent.com/62317116/87105022-f1b69300-c283-11ea-9226-19b5c6fa5d70.JPG)
 
